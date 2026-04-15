@@ -1,0 +1,8 @@
+bddk_duyurular/*.json
+bddk_mevzuat/*.json
+bddk_duyurular_icerik/**/*.json
+bddk_mevzuat_icerik/**/*.json
+__pycache__/
+*.pyc
+.env
+venv/
